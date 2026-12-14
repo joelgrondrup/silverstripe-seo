@@ -2,5 +2,5 @@
 Name: seo injector config
 ---
 SilverStripe\Core\Injector\Injector:
-  SilverStripe\ORM\PaginatedList:
+  SilverStripe\Model\List\PaginatedList:
     class: CyberDuck\SEO\ORM\SeoPaginatedList
